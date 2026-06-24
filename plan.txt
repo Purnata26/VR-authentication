@@ -1,0 +1,6 @@
+-> Re-implement 1/2 papers
+-> Use normal/cybersick data 
+
+Papers:
+1. SoundLock: A Novel User Authentication Scheme for VR Devices Using Auditory-Pupillary Response
+2. EyeSpyVR: Interactive Eye Sensing Using Off-the-Shelf,Smartphone-Based VR Headset
